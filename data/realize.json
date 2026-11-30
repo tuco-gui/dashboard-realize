@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "client": "realize-alea",
-  "generatedAt": "2026-11-23T12:12:28.352Z",
+  "generatedAt": "2026-11-30T13:31:01.348Z",
   "periodStart": "2026-10-27",
-  "periodEnd": "2026-11-22",
+  "periodEnd": "2026-11-29",
   "sources": {
     "meta": {
-      "asOf": "2026-11-22",
-      "dataThrough": "2026-11-22",
+      "asOf": "2026-11-29",
+      "dataThrough": "2026-11-29",
       "status": "ok"
     },
     "googleAds": {
-      "asOf": "2026-11-22",
-      "dataThrough": "2026-11-22",
+      "asOf": "2026-11-29",
+      "dataThrough": "2026-11-29",
       "status": "ok"
     },
     "ga4": {
-      "asOf": "2026-11-22",
-      "dataThrough": "2026-11-22",
+      "asOf": "2026-11-29",
+      "dataThrough": "2026-11-29",
       "status": "ok"
     },
     "searchConsole": {
-      "asOf": "2026-11-22",
-      "dataThrough": "2026-11-21",
+      "asOf": "2026-11-29",
+      "dataThrough": "2026-11-28",
       "status": "ok"
     },
     "googleSheets": {
-      "asOf": "2026-11-22",
-      "dataThrough": "2026-11-22",
+      "asOf": "2026-11-29",
+      "dataThrough": "2026-11-29",
       "status": "ok"
     },
     "superlogica": {
       "status": "unavailable",
-      "message": "Dados comerciais não conciliados"
+      "message": "Dados comerciais não conciliados; auditoria CRM sem resultado validado em 30/11"
     }
   },
   "metaDaily": [
@@ -175,6 +175,41 @@
       2,
       0,
       0
+    ],
+    [
+      "2026-11-23",
+      50.89,
+      2873,
+      34,
+      2
+    ],
+    [
+      "2026-11-24",
+      21.1,
+      1312,
+      13,
+      1
+    ],
+    [
+      "2026-11-26",
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      "2026-11-27",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "2026-11-29",
+      0,
+      0,
+      0,
+      0
     ]
   ],
   "googleDaily": [
@@ -208,14 +243,14 @@
     ],
     [
       "2026-11-01",
-      9.968208,
+      9.97,
       81,
       5,
       1
     ],
     [
       "2026-11-02",
-      79.249951,
+      79.25,
       110,
       15,
       1
@@ -229,7 +264,7 @@
     ],
     [
       "2026-11-04",
-      40.144552,
+      40.14,
       73,
       11,
       0
@@ -359,6 +394,34 @@
       317,
       23,
       1
+    ],
+    [
+      "2026-11-23",
+      38.81,
+      256,
+      24,
+      1
+    ],
+    [
+      "2026-11-24",
+      38.95,
+      363,
+      23,
+      1
+    ],
+    [
+      "2026-11-25",
+      38.28,
+      313,
+      23,
+      0
+    ],
+    [
+      "2026-11-26",
+      18.67,
+      81,
+      12,
+      2
     ]
   ],
   "formDaily": [
@@ -433,6 +496,18 @@
     [
       "2026-11-22",
       2
+    ],
+    [
+      "2026-11-23",
+      1
+    ],
+    [
+      "2026-11-24",
+      2
+    ],
+    [
+      "2026-11-26",
+      3
     ]
   ],
   "ga4Daily": [
@@ -624,28 +699,63 @@
       16,
       12,
       17
+    ],
+    [
+      "2026-11-23",
+      12,
+      10,
+      6,
+      15
+    ],
+    [
+      "2026-11-24",
+      9,
+      9,
+      9,
+      11
+    ],
+    [
+      "2026-11-25",
+      7,
+      7,
+      5,
+      9
+    ],
+    [
+      "2026-11-26",
+      10,
+      8,
+      7,
+      16
+    ],
+    [
+      "2026-11-28",
+      1,
+      1,
+      0,
+      2
     ]
   ],
   "ga4Sources": [
     [
       "google / cpc",
-      267
+      301
     ],
     [
       "(direct) / (none)",
-      10
+      11
     ],
     [
       "chatgpt.com / ai-assistant",
       6
     ],
     [
-      "(data not available)",
-      3
+      "tagassistant.google.com / referral",
+      6
     ],
     [
-      "tagassistant.google.com / referral",
-      2
+      "(data not available)",
+      3
     ]
   ],
   "gscDaily": [
@@ -778,20 +888,55 @@
       "2026-11-21",
       8,
       0
+    ],
+    [
+      "2026-11-22",
+      8,
+      0
+    ],
+    [
+      "2026-11-23",
+      15,
+      0
+    ],
+    [
+      "2026-11-24",
+      15,
+      0
+    ],
+    [
+      "2026-11-25",
+      20,
+      0
+    ],
+    [
+      "2026-11-26",
+      11,
+      0
+    ],
+    [
+      "2026-11-27",
+      16,
+      0
+    ],
+    [
+      "2026-11-28",
+      8,
+      0
     ]
   ],
   "gscQueries": [
     [
       "alea",
-      15,
+      25,
       0,
-      8.4
+      8.2
     ],
     [
       "alea botucatu",
-      13,
+      26,
       0,
-      6.2
+      5.5
     ],
     [
       "alea casa",
@@ -801,9 +946,9 @@
     ],
     [
       "alea construtora",
-      2,
+      5,
       0,
-      7.5
+      9
     ],
     [
       "aleia construtora",
@@ -819,15 +964,15 @@
     ],
     [
       "casa alea",
-      9,
+      15,
       0,
-      5.8
+      6.1
     ],
     [
       "casa alea botucatu",
-      9,
+      13,
       0,
-      5.1
+      5.5
     ],
     [
       "casa aleia",
@@ -855,21 +1000,27 @@
     ],
     [
       "casas alea",
-      4,
+      6,
       0,
       7.2
     ],
     [
       "casas alea botucatu",
-      9,
+      11,
       0,
-      4.9
+      5.1
     ],
     [
       "casasalea",
-      1,
+      2,
       0,
-      5
+      6
+    ],
+    [
+      "construtora alea",
+      2,
+      0,
+      7.5
     ],
     [
       "imobiliaria realize",
@@ -912,58 +1063,65 @@
     [
       "casas à venda em botucatu",
       "PHRASE",
-      143,
-      272.66,
+      162,
+      304.78,
       2
     ],
     [
       "alea botucatu",
       "PHRASE",
-      69,
-      140.08,
+      82,
+      160.73,
       3
     ],
     [
       "imoveis botucatu",
       "PHRASE",
-      82,
-      134.55,
+      90,
+      147.49,
       7
     ],
     [
       "imoveis a venda botucatu",
       "PHRASE",
-      68,
-      119.1,
+      80,
+      140.78,
       2
     ],
     [
       "casas à venda em botucatu",
       "EXACT",
-      40,
-      97.71,
+      50,
+      114.74,
       0
     ],
     [
       "casas novas botucatu",
       "PHRASE",
-      41,
-      91.5,
+      45,
+      97.35,
       2
-    ],
-    [
-      "casas minha casa minha vida botucatu",
-      "PHRASE",
-      27,
-      47.37,
-      4
     ],
     [
       "casas alea botucatu",
       "PHRASE",
-      18,
-      46.97,
-      2
+      22,
+      52.33,
+      3
+    ],
+    [
+      "casas minha casa minha vida botucatu",
+      "PHRASE",
+      28,
+      48.87,
+      4
+    ],
+    [
+      "casapatio botucatu",
+      "EXACT",
+      6,
+      39.52,
+      1
     ],
     [
       "casa financiada botucatu",
@@ -975,15 +1133,43 @@
     [
       "minha casa minha vida botucatu",
       "EXACT",
-      5,
-      7.96,
+      15,
+      23.78,
+      5
+    ],
+    [
+      "casas minha casa minha vida botucatu",
+      "EXACT",
+      9,
+      15.22,
       2
+    ],
+    [
+      "casas novas botucatu",
+      "EXACT",
+      5,
+      9.87,
+      0
+    ],
+    [
+      "alea botucatu",
+      "EXACT",
+      3,
+      5.99,
+      0
     ],
     [
       "casa 2 quartos botucatu",
       "PHRASE",
+      3,
+      5.71,
+      0
+    ],
+    [
+      "casas alea botucatu",
+      "EXACT",
       2,
-      3.95,
+      3.88,
       0
     ],
     [
@@ -1008,6 +1194,13 @@
       0
     ],
     [
+      "casas populares botucatu",
+      "EXACT",
+      0,
+      0,
+      0
+    ],
+    [
       "casa nova botucatu",
       "EXACT",
       0,
@@ -1016,6 +1209,20 @@
     ],
     [
       "casa com quintal botucatu",
+      "PHRASE",
+      0,
+      0,
+      0
+    ],
+    [
+      "casa 2 quartos botucatu",
+      "EXACT",
+      0,
+      0,
+      0
+    ],
+    [
+      "casa popular botucatu",
       "PHRASE",
       0,
       0,
@@ -1116,32 +1323,38 @@
   "adsSearchTerms": [
     [
       "alea botucatu",
-      40,
-      79.78,
+      45,
+      86.59,
       2
     ],
     [
       "minha casa minha vida botucatu",
-      29,
-      55.79,
-      8
-    ],
-    [
-      "casas alea botucatu",
-      9,
-      14.21,
-      2
+      35,
+      64.7,
+      10
     ],
     [
       "casas a venda botucatu",
-      7,
-      16.13,
+      9,
+      19.93,
       0
     ],
     [
+      "ecovita botucatu",
+      1,
+      18.26,
+      0
+    ],
+    [
+      "casas alea botucatu",
+      12,
+      18.13,
+      2
+    ],
+    [
       "casas a venda em botucatu",
-      7,
-      11.62,
+      8,
+      13.25,
       0
     ],
     [
@@ -1163,33 +1376,9 @@
       0
     ],
     [
-      "casas em botucatu até 200 mil",
-      3,
-      5.68,
-      0
-    ],
-    [
-      "casas para comprar perto de mim",
-      3,
-      2.63,
-      0
-    ],
-    [
-      "chacara a venda em botucatu",
-      3,
-      1.24,
-      0
-    ],
-    [
-      "grupo robuste",
-      3,
-      1.13,
-      0
-    ],
-    [
-      "imoveis a venda em botucatu",
-      3,
-      5.55,
+      "ecovita botucatu",
+      1,
+      8.97,
       0
     ],
     [
@@ -1199,9 +1388,57 @@
       0
     ],
     [
-      "casa a venda em botucatu",
+      "pacaembu botucatu",
+      1,
+      7.46,
+      0
+    ],
+    [
+      "casas em botucatu até 200 mil",
+      3,
+      5.68,
+      0
+    ],
+    [
+      "imoveis a venda em botucatu",
+      3,
+      5.55,
+      0
+    ],
+    [
+      "imobiliária botucatu",
+      3,
+      5.45,
+      0
+    ],
+    [
+      "empreendimento botucatu",
       2,
-      3.7,
+      5.25,
+      0
+    ],
+    [
+      "casas para vender em botucatu",
+      3,
+      5.23,
+      0
+    ],
+    [
+      "casas à venda de até 120.000 em botucatu sp",
+      3,
+      4.99,
+      0
+    ],
+    [
+      "como conseguir uma casa",
+      2,
+      4.9,
+      0
+    ],
+    [
+      "alternativa imobiliária botucatu",
+      1,
+      4.55,
       0
     ],
     [
@@ -1223,33 +1460,21 @@
       0
     ],
     [
-      "casas para vender em botucatu",
-      2,
-      3.5,
-      0
-    ],
-    [
-      "casas à venda de até 120.000 em botucatu sp",
-      2,
-      3.35,
-      0
-    ],
-    [
       "casas à venda em botucatu direto com o proprietário",
       2,
       3.8,
       0
     ],
     [
-      "como conseguir uma casa",
+      "casas em botucatu",
       2,
-      4.9,
+      3.77,
       0
     ],
     [
-      "conjunto habitacional botucatu",
+      "casa a venda em botucatu",
       2,
-      3.48,
+      3.7,
       0
     ],
     [
@@ -1259,9 +1484,15 @@
       0
     ],
     [
-      "empreendimento botucatu",
+      "conjunto habitacional botucatu",
       2,
-      5.25,
+      3.48,
+      0
+    ],
+    [
+      "casas venda botucatu",
+      1,
+      3.23,
       0
     ],
     [
@@ -1271,99 +1502,27 @@
       0
     ],
     [
-      "altos da serra botucatu",
+      "comprar imovel direto com a construtora",
       1,
-      2.16,
+      2.76,
       0
     ],
     [
-      "apartamento a venda em botucatu",
+      "grupo alea",
       1,
-      1.53,
+      2.74,
       0
     ],
     [
-      "apartamento na planta botucatu",
-      1,
-      1.96,
+      "casas para comprar perto de mim",
+      3,
+      2.63,
       0
     ],
     [
-      "atual imoveis botucatu",
+      "apartamento botucatu",
       1,
-      2.03,
-      1
-    ],
-    [
-      "baltimore botucatu",
-      1,
-      2.01,
-      0
-    ],
-    [
-      "botucatu casas",
-      1,
-      1.9,
-      0
-    ],
-    [
-      "botucatu minha casa minha vida",
-      1,
-      1.74,
-      0
-    ],
-    [
-      "brn botucatu",
-      1,
-      1.62,
-      0
-    ],
-    [
-      "casa a venda centro botucatu",
-      1,
-      1.74,
-      0
-    ],
-    [
-      "casa botucatu",
-      1,
-      2.08,
-      0
-    ],
-    [
-      "casa em condominio botucatu",
-      1,
-      1.68,
-      0
-    ],
-    [
-      "casa mrv botucatu",
-      1,
-      1.86,
-      0
-    ],
-    [
-      "casa nova botucatu",
-      1,
-      1.27,
-      1
-    ],
-    [
-      "casa para vender em botucatu",
-      1,
-      2.12,
-      0
-    ],
-    [
-      "casa vale do sol botucatu",
-      1,
-      1.76,
-      0
-    ],
-    [
-      "casas botucatu venda",
-      1,
-      1.54,
+      2.37,
       0
     ],
     [
@@ -1373,43 +1532,25 @@
       0
     ],
     [
-      "casas em botucatu",
+      "kitnet a venda em botucatu",
       1,
-      2.08,
-      0
-    ],
-    [
-      "casas novas a venda em botucatu",
-      1,
-      1.98,
-      0
-    ],
-    [
-      "casas populares botucatu",
-      1,
-      1.74,
-      2
-    ],
-    [
-      "casas venda botucatu",
-      1,
-      3.23,
-      0
-    ],
-    [
-      "casas à venda em botucatu direto com o proprietário ouro verde",
-      1,
-      1.8,
-      0
-    ],
-    [
-      "chacaras a venda botucatu",
-      1,
-      2.13,
+      2.25,
       0
     ],
     [
       "chácara botucatu",
+      1,
+      2.19,
+      0
+    ],
+    [
+      "loteamento em botucatu",
+      1,
+      2.19,
+      0
+    ],
+    [
+      "terrenos a venda em botucatu",
       1,
       2.19,
       0
@@ -1421,135 +1562,27 @@
       0
     ],
     [
-      "condomínio mirante da serra botucatu",
+      "altos da serra botucatu",
       1,
-      1.75,
+      2.16,
       0
     ],
     [
-      "dom zioni residencial",
+      "chacaras a venda botucatu",
       1,
-      1.55,
+      2.13,
       0
     ],
     [
-      "ecovita botucatu",
+      "casa para vender em botucatu",
       1,
-      8.97,
+      2.12,
       0
     ],
     [
-      "expande corretora botucatu",
+      "casa botucatu",
       1,
-      1.81,
-      0
-    ],
-    [
-      "imobiliarias botucatu",
-      1,
-      1.82,
-      0
-    ],
-    [
-      "imobiliária botucatu solutudo",
-      1,
-      1.63,
-      0
-    ],
-    [
-      "imobiliária botucatu sp",
-      1,
-      2.04,
-      0
-    ],
-    [
-      "imóveis botucatu",
-      1,
-      1.88,
-      0
-    ],
-    [
-      "indaia botucatu",
-      1,
-      1.63,
-      0
-    ],
-    [
-      "kitnet a venda em botucatu",
-      1,
-      2.25,
-      0
-    ],
-    [
-      "le ville botucatu",
-      1,
-      1.97,
-      0
-    ],
-    [
-      "loteamento em botucatu",
-      1,
-      2.19,
-      0
-    ],
-    [
-      "minha casa minha vida botucatu inscrição",
-      1,
-      1.62,
-      0
-    ],
-    [
-      "minha casa minha vida botucatu sp",
-      1,
-      1.84,
-      0
-    ],
-    [
-      "pacaembu botucatu",
-      1,
-      7.46,
-      0
-    ],
-    [
-      "rancho rio bonito botucatu venda",
-      1,
-      2.01,
-      0
-    ],
-    [
-      "residencial altos da serra botucatu",
-      1,
-      1.56,
-      0
-    ],
-    [
-      "residencial botucatu",
-      1,
-      1.93,
-      1
-    ],
-    [
-      "residencial esmeralda botucatu",
-      1,
-      1.87,
-      0
-    ],
-    [
-      "residencial tulipas botucatu",
-      1,
-      1.78,
-      0
-    ],
-    [
-      "sorteio de casas em botucatu",
-      1,
-      1.8,
-      0
-    ],
-    [
-      "spazio verde botucatu",
-      1,
-      1.35,
+      2.08,
       0
     ],
     [
@@ -1559,9 +1592,189 @@
       0
     ],
     [
-      "terrenos a venda em botucatu",
+      "imobiliária botucatu sp",
       1,
-      2.19,
+      2.04,
+      0
+    ],
+    [
+      "atual imoveis botucatu",
+      1,
+      2.03,
+      1
+    ],
+    [
+      "construtora alea",
+      1,
+      2.03,
+      0
+    ],
+    [
+      "baltimore botucatu",
+      1,
+      2.01,
+      0
+    ],
+    [
+      "rancho rio bonito botucatu venda",
+      1,
+      2.01,
+      0
+    ],
+    [
+      "casas novas a venda em botucatu",
+      1,
+      1.98,
+      0
+    ],
+    [
+      "le ville botucatu",
+      1,
+      1.97,
+      0
+    ],
+    [
+      "apartamento na planta botucatu",
+      1,
+      1.96,
+      0
+    ],
+    [
+      "casas para comprar botucatu",
+      1,
+      1.96,
+      0
+    ],
+    [
+      "residencial botucatu",
+      1,
+      1.93,
+      1
+    ],
+    [
+      "botucatu casas",
+      1,
+      1.9,
+      0
+    ],
+    [
+      "imóveis botucatu",
+      1,
+      1.88,
+      0
+    ],
+    [
+      "residencial esmeralda botucatu",
+      1,
+      1.87,
+      0
+    ],
+    [
+      "casa mrv botucatu",
+      1,
+      1.86,
+      0
+    ],
+    [
+      "casas à venda botucatu",
+      1,
+      1.86,
+      0
+    ],
+    [
+      "minha casa minha vida botucatu sp",
+      1,
+      1.84,
+      0
+    ],
+    [
+      "imobiliarias botucatu",
+      1,
+      1.82,
+      0
+    ],
+    [
+      "bem te vi botucatu",
+      1,
+      1.81,
+      0
+    ],
+    [
+      "expande corretora botucatu",
+      1,
+      1.81,
+      0
+    ],
+    [
+      "casas à venda em botucatu direto com o proprietário ouro verde",
+      1,
+      1.8,
+      0
+    ],
+    [
+      "sorteio de casas em botucatu",
+      1,
+      1.8,
+      0
+    ],
+    [
+      "residencial tulipas botucatu",
+      1,
+      1.78,
+      0
+    ],
+    [
+      "casa vale do sol botucatu",
+      1,
+      1.76,
+      0
+    ],
+    [
+      "condomínio mirante da serra botucatu",
+      1,
+      1.75,
+      0
+    ],
+    [
+      "botucatu minha casa minha vida",
+      1,
+      1.74,
+      0
+    ],
+    [
+      "casa a venda centro botucatu",
+      1,
+      1.74,
+      0
+    ],
+    [
+      "casas populares botucatu",
+      1,
+      1.74,
+      2
+    ],
+    [
+      "comprar casa botucatu",
+      1,
+      1.73,
+      0
+    ],
+    [
+      "casa em botucatu a venda",
+      1,
+      1.72,
+      0
+    ],
+    [
+      "pacaembu vida nova 3 botucatu",
+      1,
+      1.71,
+      0
+    ],
+    [
+      "casa em condominio botucatu",
+      1,
+      1.68,
       0
     ],
     [
@@ -1571,39 +1784,33 @@
       0
     ],
     [
-      "alternativa imobiliária botucatu",
+      "residencial hibisco botucatu",
       1,
-      4.55,
+      1.66,
       0
     ],
     [
-      "apartamento botucatu",
+      "imobiliária botucatu solutudo",
       1,
-      2.37,
+      1.63,
       0
     ],
     [
-      "comprar imovel direto com a construtora",
+      "indaia botucatu",
       1,
-      2.76,
+      1.63,
       0
     ],
     [
-      "construtora alea",
+      "brn botucatu",
       1,
-      2.03,
+      1.62,
       0
     ],
     [
-      "ecovita botucatu",
+      "minha casa minha vida botucatu inscrição",
       1,
-      18.26,
-      0
-    ],
-    [
-      "grupo alea",
-      1,
-      2.74,
+      1.62,
       0
     ],
     [
@@ -1611,13 +1818,67 @@
       1,
       1.61,
       0
+    ],
+    [
+      "residencial altos da serra botucatu",
+      1,
+      1.56,
+      0
+    ],
+    [
+      "dom zioni residencial",
+      1,
+      1.55,
+      0
+    ],
+    [
+      "casas botucatu venda",
+      1,
+      1.54,
+      0
+    ],
+    [
+      "apartamento a venda em botucatu",
+      1,
+      1.53,
+      0
+    ],
+    [
+      "spazio verde botucatu",
+      1,
+      1.35,
+      0
+    ],
+    [
+      "casa nova botucatu",
+      1,
+      1.27,
+      1
+    ],
+    [
+      "chacara a venda em botucatu",
+      3,
+      1.24,
+      0
+    ],
+    [
+      "casas mrv botucatu",
+      1,
+      1.19,
+      0
+    ],
+    [
+      "grupo robuste",
+      3,
+      1.13,
+      0
     ]
   ],
-  "metaReach": 13690,
-  "ga4Users": 242,
-  "ga4NewUsers": 242,
-  "ga4EngagedSessions": 162,
-  "googleWhatsappSecondaryTotal": 13,
+  "metaReach": 14431,
+  "ga4Users": 269,
+  "ga4NewUsers": 269,
+  "ga4EngagedSessions": 189,
+  "googleWhatsappSecondaryTotal": 15,
   "qualified": null,
   "opportunities": null,
   "visits": null,
@@ -1649,37 +1910,37 @@
     ],
     [
       "ALEA NOV 2026 | A | IMAGEM + COPIES WHATSAPP",
-      112.87,
-      6032,
-      77,
-      16
+      132.81,
+      7129,
+      86,
+      17
     ],
     [
       "ALEA NOV 2026 | B | IMAGEM + COPIES WHATSAPP",
-      76.55,
-      4077,
-      47,
+      91.03,
+      4988,
+      57,
       7
     ],
     [
       "ALEA NOV 2026 | C | IMAGEM + COPIES WHATSAPP",
-      75.04,
-      4552,
-      74,
-      8
+      102.09,
+      6313,
+      96,
+      9
     ],
     [
       "ALEA NOV 2026 | E | IMAGEM + COPIES WHATSAPP",
-      16.64,
-      638,
-      11,
-      1
+      23.87,
+      894,
+      15,
+      3
     ],
     [
       "ALEA NOV 2026 | A | REMARKETING",
-      71.87,
-      3315,
-      43,
+      75.16,
+      3475,
+      45,
       5
     ]
   ]
